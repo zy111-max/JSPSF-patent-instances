@@ -1,0 +1,16 @@
+instance,set,jobs_x_machines,operations,BKS,file
+housing3x12,engineering case (reducer housings),3x4,36,95,instances/housing3x12.txt
+01_la10_SF,literature (lit59),10x10,100,1030,instances/01_la10_SF.txt
+27_la16_SF,literature (lit59),15x10,225,1456,instances/27_la16_SF.txt
+39_se19_SF,literature (lit59),15x10,225,1328,instances/39_se19_SF.txt
+42_182_SF,literature (lit59),20x10,387,2856,instances/42_182_SF.txt
+abz5_SF2C,hard set (SF2C),10x10,100,912,instances/abz5_SF2C.txt
+orb5_SF2C,hard set (SF2C),10x10,100,716,instances/orb5_SF2C.txt
+la21_SF2C,hard set (SF2C),15x10,150,958,instances/la21_SF2C.txt
+swv4_SF2C,hard set (SF2C),20x10,200,1192,instances/swv4_SF2C.txt
+ta1_SF2C,hard set (SF2C),15x15,225,977,instances/ta1_SF2C.txt
+swv6_SF2C,hard set (SF2C),20x15,300,1304,instances/swv6_SF2C.txt
+ta23_SF2C,hard set (SF2C),20x20,400,1185,instances/ta23_SF2C.txt
+swv15_SF2C,hard set (SF2C),50x10,500,2808,instances/swv15_SF2C.txt
+ta41_SF2C,hard set (SF2C),30x20,600,1830,instances/ta41_SF2C.txt
+ta71_SF2C,hard set (SF2C),100x20,2000,5464,instances/ta71_SF2C.txt
